@@ -1,0 +1,70 @@
+.imageCadre {
+  width: 400px;
+  height: 300px;
+  border-radius: 20px;
+  background-color: green;
+}
+
+h3 {
+  font-size: 25px;
+  width: 400px;
+  margin-top: -120px;
+  margin-bottom: 120px;
+  text-align: start;
+  color: #02015a;
+}
+
+.hidenBTNStyle3 {
+  margin-top: 40px;
+  width: 110px;
+  height: 30px;
+  border-radius: 80px;
+  background-color: rgba(10, 177, 255, 0.1);
+}
+.hidenBTNStyle3 p {
+  font-size: 16px;
+  font-weight: bold;
+  /* 1. Define the gradient */
+  color: blue;
+
+  padding-top: 5px;
+}
+
+.date {
+  font-size: 12px;
+  color: rgba(146, 157, 164, 0.681);
+  margin-left: 220px;
+  margin-top: -25px;
+}
+#LastSection {
+  background-color: rgba(212, 174, 250, 0.408);
+  border-radius: 30px;
+  height: 350px;
+  width: 1280px;
+  padding-left: 35px;
+}
+#LastSection p {
+  text-align: start;
+}
+#LastSection h2 {
+  color: blue;
+}
+#LastSection input {
+  width: 420px;
+  height: 60px;
+  background-color: white;
+  margin-left: -80px;
+  margin-top: 150px;
+}
+#LastSection input[type="submit"] {
+  width: 200px;
+  background-color: #573cff;
+  color: white;
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+#LastSection input::placeholder {
+  color: rgba(120, 120, 168, 0.803);
+  font-size: 16px;
+}

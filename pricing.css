@@ -1,0 +1,173 @@
+.firstDiv {
+  background-color: rgba(243, 247, 251, 1);
+  position: relative;
+  z-index: -3;
+  margin-top: -300px;
+  padding-top: 300px;
+}
+#firstDiv h1,
+#firstDiv span {
+  z-index: 0;
+}
+.StyledContainer4 {
+  width: 1700px;
+  height: 430px;
+  background: linear-gradient(#072aed, white);
+  filter: blur(90px); /* Gradient */
+  border-radius: 60%;
+  z-index: -1;
+  position: absolute;
+  margin-left: 500px;
+  margin-top: -60px;
+}
+
+.Row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  margin-top: 80px;
+  margin-left: 25px;
+}
+
+.Card {
+  width: 400px;
+  height: auto;
+  border-radius: 20px;
+  background-color: white;
+  padding-bottom: 50px;
+  margin-bottom: 80px;
+}
+.Card div {
+  background-color: #573cff;
+  width: 100px;
+  height: 30px;
+  border-radius: 80px;
+  margin-left: 35px;
+  margin-top: 50px;
+}
+.Card div p {
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  text-justify: center;
+  font-size: 16px;
+}
+.price {
+  margin-left: 35px;
+  text-align: start;
+  font-size: 40px;
+  color: #02015a;
+}
+.price span {
+  font-size: 60px;
+}
+
+.price + p {
+  margin-top: -160px;
+  margin-bottom: 10px;
+  text-align: start;
+  margin-left: 35px;
+}
+.Card ul {
+  font-size: 20px;
+  color: #02015a;
+}
+.Card li {
+  margin-bottom: 15px;
+}
+
+.CardBTN {
+  background-color: white;
+  border: solid 2px #573cff;
+  color: #573cff;
+  margin-left: 35px;
+  margin-right: 35px;
+  margin-top: 20px;
+  width: 330px;
+}
+#middelCard {
+  background-color: #573cff;
+}
+#middelCard p,
+#middelCard li {
+  color: white;
+}
+/* 1. Main Details Container */
+details {
+  cursor: pointer;
+  font-size: 12px;
+  color: #02015a;
+  width: 800px;
+  /* Changed to min-height so it can expand when open */
+  min-height: 70px;
+  border-radius: 10px;
+  transition: all 0.6s ease;
+  overflow: hidden; /* Keeps the background color inside the rounded corners */
+}
+details[open] {
+  padding-left: 10px;
+
+  padding-right: 10px;
+}
+
+/* 2. Summary Styling */
+summary {
+  list-style: none;
+  transition: background-color 0.2s;
+  padding-left: 25px;
+  /* Adjusted padding to center text within the 70px height */
+  padding-top: 20px;
+  height: 50px;
+  font-size: 27px;
+}
+
+/* 3. States: Hover and Open */
+summary:hover,
+details[open],
+details[open] summary {
+  background-color: rgba(190, 220, 251, 0.652);
+}
+
+/* 4. The Nested (Second) Details Fix */
+/* This makes the second tag take up less width than the first */
+details[open] details {
+  width: 90%; /* Occupies less horizontal space */
+  margin: 10px auto; /* Centers it and adds small spacing */
+  font-size: 9px;
+  min-height: 50px; /* Slightly smaller height for nested items */
+  cursor: pointer;
+}
+
+/* 5. Removing the 900px margin to keep the layout tight */
+details[open] details summary {
+  margin-bottom: 10px;
+  padding-top: 10px;
+}
+
+/* 6. Layout Section */
+.DetailsSection {
+  display: grid;
+  justify-content: center;
+  gap: 13px;
+}
+
+#SectionFour {
+  width: 90%;
+  height: 270px;
+  background-color: rgba(203, 221, 239, 0.875);
+  border-radius: 30px;
+  margin-left: 70px;
+  padding-top: 50px;
+  margin-bottom: 40px;
+}
+#SectionFour h3 {
+  font-size: 32px;
+  text-align: center;
+  color: #02015a;
+}
+#SectionFour button {
+  background-color: #573cff;
+  border: none;
+  margin-left: 39%;
+  margin-top: 20px;
+}
